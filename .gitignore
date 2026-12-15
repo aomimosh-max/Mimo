@@ -1,10 +1,30 @@
+# ===== Android Build Artifacts =====
 *.iml
 .gradle
 /local.properties
 /.idea
 .DS_Store
 /build
+*/build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# ===== Kotlin/JVM Compiled Classes =====
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== IDE & Editor Files =====
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== OS Generated Files =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
