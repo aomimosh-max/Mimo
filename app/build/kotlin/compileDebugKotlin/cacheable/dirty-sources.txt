@@ -1,3 +1,0 @@
-/workspaces/Mimo/app/src/main/java/com/zajel/app/presentation/theme/Color.kt
-/workspaces/Mimo/app/src/main/java/com/zajel/app/presentation/theme/Theme.kt
-/workspaces/Mimo/app/src/main/java/com/zajel/app/MainActivity.kt
